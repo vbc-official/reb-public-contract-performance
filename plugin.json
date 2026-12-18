@@ -1,0 +1,17 @@
+{
+  "name": "reb-public-contract-performance",
+  "displayName": "Quản lý bảo lãnh thực hiện hợp đồng, tạm ứng và giải ngân vốn đầu tư",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/reb-public-contract-performance",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quản lý bảo lãnh thực hiện hợp đồng, tạm ứng và giải ngân vốn đầu tư - thủ tục hoàn thiện hợp đồng sau trúng thầu, phát hành Bảo lãnh thực hiện hợp đồng | AI Skill BĐS & Đấu thầu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill reb-public-contract-performance cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho reb-public-contract-performance"
+  ]
+}
